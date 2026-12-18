@@ -1,0 +1,5 @@
+,Delta CAGR(pp),CI Delta CAGR,Delta Sharpe,CI Delta Sharpe,Win Rate CAGR/Sharpe,Share of oracle advantage (%) CAGR/Sharpe
+Control,0.01,"(np.float64(-0.07), np.float64(0.09))",-0.003,"(np.float64(-0.011), np.float64(0.005))","(np.float64(0.51), np.float64(0.445))",
+A:sigma,0.4,"(np.float64(0.14), np.float64(0.67))",0.056,"(np.float64(0.039), np.float64(0.072))","(np.float64(0.56), np.float64(0.68))","(72, 65)"
+B:phi,0.23,"(np.float64(0.1), np.float64(0.37))",0.014,"(np.float64(0.004), np.float64(0.025))","(np.float64(0.595), np.float64(0.575))","(92, 71)"
+C:both,0.73,"(np.float64(0.36), np.float64(1.1))",0.092,"(np.float64(0.067), np.float64(0.116))","(np.float64(0.56), np.float64(0.725))","(79, 75)"

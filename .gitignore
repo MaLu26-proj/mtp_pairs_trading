@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# intermediate backtest results
+partial_*.csv
+
+# editor and system
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
