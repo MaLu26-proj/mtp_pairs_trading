@@ -29,8 +29,7 @@ on when such re-calibration pays off.
 The spread of a cointegrated pair, S_t = log Y_t − β log X_t − α, is modelled as a
 stationary AR(1) process, S_{t+1} = φ S_t + σ ε_{t+1}. A trade is opened when |S_t|
 exceeds a threshold U and closed when the spread returns to 0, so each trade yields a
-minimum profit of U in units of the spread. The MTP criterion (Lin, McCrae & Gulati,
-2006; Puspaningrum, Lin & Gulati, 2010) chooses U to maximise the minimum total profit
+minimum profit of U in units of the spread. The MTP criterion (Puspaningrum et al. 2009) chooses U to maximise the minimum total profit
 over a horizon of T days,
 
     MTP(U) = ( T / (TD(U) + ITD(U)) − 1 ) · U,
@@ -154,8 +153,7 @@ differences are of interest.
   The effect is significant but moderate: a few tenths of a percentage point of CAGR and
   up to 0.09 in Sharpe ratio, at a Sharpe level of about 3.
 - The comparison is against a static strategy over roughly eight years without
-  re-calibration. Since regimes in the simulation do not recur, the yearly benefit likely
-  grows with the horizon, so the CAGR difference does not transfer to other horizons.
+  re-calibration. Since regimes in the simulation do not recur, the naive strategy is increasingly mis-calibrated over time, so the CAGR difference does not transfer to other horizons.
   The benefit of frequent re-calibration relative to realistic schedules (e.g. annual)
   has not been tested.
 
@@ -221,12 +219,7 @@ All notebooks are run from their own folder and add the project root to the Pyth
 
 ## References
 
-- Lin, Y.-X., McCrae, M., & Gulati, C. (2006). Loss protection in pairs trading through
-  minimum profit bounds: A cointegration approach. *Journal of Applied Mathematics and
-  Decision Sciences*, 2006, 1–14.
-- Puspaningrum, H., Lin, Y.-X., & Gulati, C. M. (2010). Finding the optimal pre-set
-  boundaries for pairs trading strategy based on cointegration technique. *Journal of
-  Statistical Theory and Practice*, 4(3), 391–419.
+Puspaningrum, H., Lin, Y.-X. and Gulati, C. (2009). Finding the Optimal Pre-set Boundaries for Pairs Trading Strategy Based on Cointegration Technique. Working Paper 21-09, Centre for Statistical and Survey Methodology, University of Wollongong. https://ro.uow.edu.au/cssmwp/41
 
 ## Origin of ideas and use of AI tools
 
