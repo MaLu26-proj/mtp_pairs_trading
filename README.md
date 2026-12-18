@@ -1,6 +1,6 @@
 # Dynamic MTP Entry for Cointegration-Based Pairs Trading
 
-A research project on optimal trade entry in pairs trading: a validated numerical
+A project on optimal trade entry in pairs trading: a validated numerical
 implementation of the *Minimum Total Profit* (MTP) criterion, a computationally cheap
 way to re-calibrate the MTP entry to changing spread dynamics, and a simulation study
 on when such re-calibration pays off.
